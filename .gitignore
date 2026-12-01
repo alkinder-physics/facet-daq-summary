@@ -1,0 +1,7 @@
+*.xlsx
+*.pptx
+*_notes.csv
+*.json
+__pycache__/
+*.pyc
+*.log

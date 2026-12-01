@@ -1,0 +1,4 @@
+regex,label
+# Extra readable names for scan PVs, checked before the built-in list in shift_summary.py.
+# Use with: python shift_summary.py --expt T638 --pv-labels my_labels.csv
+SIOC:SYS1:ML00:CALCOUT054,M12 / slice emittance knob
